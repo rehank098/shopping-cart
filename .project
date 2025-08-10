@@ -34,4 +34,31 @@
 		<nature>org.eclipse.jdt.core.javanature</nature>
 		<nature>org.eclipse.wst.jsdt.core.jsNature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>WebContent/images/122.png</name>
+			<type>1</type>
+			<locationURI>PARENT-2-PROJECT_LOC/OneDrive/Pictures/Screenshots/Screenshot%202025-08-09%20134014.png</locationURI>
+		</link>
+		<link>
+			<name>WebContent/images/logo-removebg-preview.png</name>
+			<type>1</type>
+			<locationURI>PARENT-2-PROJECT_LOC/Downloads/logo-removebg-preview.png</locationURI>
+		</link>
+		<link>
+			<name>WebContent/images/slide1.png</name>
+			<type>1</type>
+			<locationURI>PARENT-2-PROJECT_LOC/OneDrive/Pictures/Screenshots/slide1.png.png</locationURI>
+		</link>
+		<link>
+			<name>WebContent/images/souledstore.png</name>
+			<type>1</type>
+			<locationURI>PARENT-2-PROJECT_LOC/OneDrive/Pictures/Screenshots/souledstore.png</locationURI>
+		</link>
+		<link>
+			<name>WebContent/images/ss2.png</name>
+			<type>1</type>
+			<locationURI>PARENT-2-PROJECT_LOC/OneDrive/Pictures/Screenshots/ss2.png</locationURI>
+		</link>
+	</linkedResources>
 </projectDescription>

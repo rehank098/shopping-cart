@@ -1,178 +1,139 @@
 body {
-	background-color: #E6F9E6;
+    background-color: #f9f9f9;
+    font-family: "Segoe UI", sans-serif;
 }
-/* Add a dark background color with a little bit see-through */
+
+/* Navbar (Optional: Keep if used) */
 .navbar {
-	margin-bottom: 0;
-	background-color: #2d2d30;
-	border: 0;
-	font-size: 14px !important;
-	letter-spacing: 4px;
-	opacity: 0.9;
+    margin-bottom: 2px;
+    background-color: #2d2d30;
+    border: 0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    opacity: 0.95;
+    color:white;
+    
 }
-
-/* Add a gray color to all navbar links */
 .navbar li a, .navbar .navbar-brand {
-	color: #d5d5d5 !important;
+    color: rgb(0, 0, 0) !important;
 }
-
-/* On hover, the links will turn white */
 .navbar-nav li a:hover {
-	color: red !important;
+    color: white !important;
 }
-
-/* The active link */
 .navbar-nav li.active a {
-	color: #fff !important;
-	background-color: #29292c !important;
+    color: #fff !important;
+    background-color: #FDFCFC !important;
 }
 
-/* Remove border color from the collapsible button */
-.navbar-default .navbar-toggle {
-	border-color: transparent;
-}
-
-/* Dropdown */
-.open .dropdown-toggle {
-	color: #fff;
-	background-color: #555 !important;
-}
-
-/* Dropdown links */
-.dropdown-menu li a {
-	color: #000 !important;
-}
-
-/* On hover, the dropdown links will turn red */
-.dropdown-menu li a:hover {
-	background-color: white !important;
-}
-
-/* Add a dark gray background color to the modal header and center text */
-button {
-	background-color: black;
-	color: white;
-	font-weight: bold;
-	border: 1px solid black;
-	padding: 7px;
-	border-radius: 5px;
-}
-
-button:hover {
-	background-color: green;
-	color: white;
-	border: 1px solid red;
-	padding: 7px;
-	font-weight: bold;
-}
-
-.bg-1 {
-	background: #2d2d30;
-	color: #bdbdbd;
-}
-
-.bg-1 h3 {
-	color: #fff;
-}
-
-.bg-1 p {
-	font-style: italic;
-}
-
+/* Product Grid */
 .products {
-	background-color: #E6F9E6 !important;
-	padding: 20px;
+    padding-top: 30px;
+    padding-bottom: 50px;
 }
 
-.jumbotron {
-	background-color: #33cc33; /*#f4511e; /* Orange */
-	color: #ffffff;
+.product-card {
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-/*Handling the price tag*/
-.price {
-	color: red;
-	font-weight: bold;
-	font-size: 20px;
+.product-card .thumbnail {
+    border: none;
+    padding: 0;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.product-details {
+    padding: 15px;
+    text-align: left;
 }
 
 .productname {
-	color: green;
-	font-size: 15px;
-	font-family: fantasy;
+    font-weight: 600;
+    font-size: 16px;
+    color: #222;
+    margin: 0 0 5px 0;
 }
 
 .productinfo {
-	color: black;
-	/* text-align: center; */
-	font-size: 12px;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+    min-height: 40px;
 }
 
-/* If the screen size is 601px or more, set the font-size of <div> to 80px */
-@media only screen and (min-width: 601px) {
-	.tab {
-		border-radius: 10px;
-		background-color: #FFE5CC;
-		font-weight: bold;
-		font-style: normal;
-		font-size: 20px;
-		margin-left: 20px;
-		margin-right: 20px;
-		padding-top: 20px;
-		padding-bottom: 15px;
-	}
+.price {
+    color: #e53935;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
 }
 
-/* If the screen size is 600px or less, set the font-size of <div> to 30px */
+.product-card button {
+    width: 48%;
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+.fullscreen-banner {
+		   margin:20px auto;
+		   border-radius:4rem;
+			width: 96%;
+			height: 100vh;
+			background: url('images/souledstore.png') no-repeat center center;
+			background-size: cover;
+		}
+
+/* Buttons */
+button.btn-danger {
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+
+button.btn-primary {
+    background-color: #000000 ;
+    color: white;
+    border: none;
+}
+
+button.btn-danger:hover {
+    background-color: #d32f2f;
+}
+
+button.btn-primary:hover {
+    background-color:#000000;
+}
+
+/* Responsive Adjustments */
 @media only screen and (max-width: 600px) {
-	.tab {
-		border-radius: 10px;
-		background-color: #FFE5CC;
-		font-weight: bold;
-		font-style: normal;
-		font-size: 20px;
-		margin-left: 2%;
-		margin-right: 2%;
-		padding-top: 8px;
-		padding-bottom: 8px;
-	}
+    .product-card .thumbnail {
+        text-align: center;
+    }
+    .product-details {
+        text-align: center;
+    }
+    .product-card button {
+        width: 100%;
+        margin-bottom: 5px;
+    }
 }
 
-/* Shopping Cart notification Batch */
-*.icon-blue {
-	color: #0088cc;
-}
 
-*.icon-grey {
-	color: grey;
-}
 
-i {
-	width: 70px;
-	height: 50px;
-	text-align: center;
-	vertical-align: middle;
-	position: relative;
-}
-
-.badge:after {
-	content: attr(data-count);
-	position: absolute;
-	background: #ff6600;
-	height: 2rem;
-	top: 0.15rem;
-	right: 0.15rem;
-	width: 2rem;
-	text-align: center;
-	line-height: 2rem;
-	font-size: 1rem;
-	border-radius: 50%;
-	color: white;
-	border: 1px solid #ff6600;
-	font-family: sans-serif;
-	font-weight: bold;
-}
-
-i.fa::before {
-	font-size: 3rem !important;
-}

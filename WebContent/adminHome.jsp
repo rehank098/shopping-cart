@@ -15,6 +15,17 @@
 	src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
 <script
 	src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+	
+	<style >
+		.fullscreen-banner {
+		   margin:20px auto;
+		   border-radius:4rem;
+			width: 96%;
+			height: 100vh;
+			background: url('./images/BANNER.png') no-repeat center center;
+			background-size: cover;
+		}
+	</style>
 </head>
 <body style="background-color: #E6F9E6;">
 	<%
@@ -37,6 +48,8 @@
 	%>
 
 	<jsp:include page="header.jsp" />
+	
+    <div class="fullscreen-banner" ></div>
 
 	<div class="products" style="background-color: #E6F9E6;">
 

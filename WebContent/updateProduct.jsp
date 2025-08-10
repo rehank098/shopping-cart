@@ -16,7 +16,7 @@
 <script
 	src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
 </head>
-<body style="background-color: #E6F9E6;">
+<body style="background-color: #FFFFFF;">
 	<%
 	/* Checking the user credentials */
 	String utype = (String) session.getAttribute("usertype");
@@ -80,21 +80,18 @@
 						%>
 						<label for="producttype">Product Type</label> <select name="type"
 							id="producttype" class="form-control" required>
-							<option value="mobile"
-								<%="mobile".equalsIgnoreCase(ptype) ? "selected" : ""%>>MOBILE</option>
-							<option value="tv"
-								<%="tv".equalsIgnoreCase(ptype) ? "selected" : ""%>>TV</option>
-							<option value="camera"
-								<%="camera".equalsIgnoreCase(ptype) ? "selected" : ""%>>CAMERA</option>
-							<option value="laptop"
-								<%="laptop".equalsIgnoreCase(ptype) ? "selected" : ""%>>LAPTOP</option>
-							<option value="tablet"
-								<%="tablet".equalsIgnoreCase(ptype) ? "selected" : ""%>>TABLET</option>
-							<option value="speaker"
-								<%="speaker".equalsIgnoreCase(ptype) ? "selected" : ""%>>SPEAKER</option>
-							<option value="other"
-								<%="other".equalsIgnoreCase(ptype) ? "selected" : ""%>>Some
-								Other Appliances</option>
+							<option value="Shirts"
+								<%="mobile".equalsIgnoreCase(ptype) ? "selected" : ""%>>Shirts</option>
+							<option value="Tshirts"
+								<%="tv".equalsIgnoreCase(ptype) ? "selected" : ""%>>Tshirts</option>
+							<option value="Jeans"
+								<%="camera".equalsIgnoreCase(ptype) ? "selected" : ""%>>Jeans</option>
+							<option value="Trackpants"
+								<%="laptop".equalsIgnoreCase(ptype) ? "selected" : ""%>>Trackpants</option>
+							<option value="Hoodies"
+								<%="tablet".equalsIgnoreCase(ptype) ? "selected" : ""%>>Hoodies</option>
+							<option value="Sneakers"
+								<%="speaker".equalsIgnoreCase(ptype) ? "selected" : ""%>>Sneakers</option>
 						</select>
 					</div>
 				</div>
